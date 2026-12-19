@@ -1,5 +1,29 @@
 # svelte
 
+## 5.62.1
+
+### Patch Changes
+
+- fix: analyze block binding defaults and wait for their async dependencies ([#19858](https://github.com/sveltejs/svelte/pull/19858))
+
+- fix: reject await expressions in synchronous block and derived destructuring patterns ([#19852](https://github.com/sveltejs/svelte/pull/19852))
+
+- fix: reject uncalled runes passed as function arguments ([#19856](https://github.com/sveltejs/svelte/pull/19856))
+
+- fix: preserve nullish and async derived overrides during server rendering ([#19854](https://github.com/sveltejs/svelte/pull/19854))
+
+- fix: defer class derived expressions that reference later declarations ([#19857](https://github.com/sveltejs/svelte/pull/19857))
+
+- fix: evaluate nested destructuring defaults once and in binding order ([#19851](https://github.com/sveltejs/svelte/pull/19851))
+
+- fix: detect focus inside shadow roots for `bind:focused` ([#19772](https://github.com/sveltejs/svelte/pull/19772))
+
+- fix: respect constructor parameters shadowing runes in class field assignments ([#19850](https://github.com/sveltejs/svelte/pull/19850))
+
+- fix: track `bind:focused` on `<svelte:window>`, `<svelte:document>` and `<svelte:body>` ([#19842](https://github.com/sveltejs/svelte/pull/19842))
+
+- fix: avoid single-keyframe `animate()` call in zero-duration outros ([#19845](https://github.com/sveltejs/svelte/pull/19845))
+
 ## 5.62.0
 
 ### Minor Changes
